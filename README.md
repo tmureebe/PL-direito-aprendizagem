@@ -1,22 +1,34 @@
-# Modelo de proposição legislativa cidadã
+# Direito à educação, objetivos de aprendizagem e deveres de ensino
 
-Este é o repositório-modelo da **Engenharia Legislativa Aberta**. O **Catálogo Legislativo Brasil** permite encontrar minutas publicadas por diferentes autorias. [Conheça a iniciativa](https://tmureebe.github.io/catalogo-legislativo-brasil/).
+Altera as Leis nºs 9.394, de 20 de dezembro de 1996, 12.244, de 24 de maio de 2010, 15.247, de 31 de outubro de 2025, e 15.388, de 14 de abril de 2026, para distinguir as prestações educacionais exigíveis dos objetivos de aprendizagem e dos resultados individuais e precisar a denominação das medidas para a superação de defasagens de aprendizagem.
 
-Use este modelo para manter **uma proposição por repositório**, com autoria, versões e discussão públicas. Você pode criar quantos repositórios precisar. O exemplo sobre bibliotecas mostra como organizar uma minuta.
+| Campo | Informação |
+| --- | --- |
+| Autoria | tmureebe |
+| Tema | Educação |
+| Tipo | Projeto de lei |
+| Esfera | Federal |
+| Situação | Rascunho |
+| Localidade | Brasil — âmbito nacional |
 
-**[Abrir o guia ilustrado para a primeira publicação](docs/guia.md)**
+## Por que esta proposta foi criada
 
-Use o [gerador de fichas](https://tmureebe.github.io/catalogo-legislativo-brasil/gerador.html) para preencher ou importar os metadados e obter o arquivo `proposicao.json` no navegador. O exemplo principal descreve um projeto de lei. Veja também uma [ficha de exemplo para uma PEC](docs/exemplo-pec.json).
+Quando um estudante ainda não aprendeu o conteúdo previsto, a escola precisa avaliar a dificuldade e oferecer o apoio devido. Saber se a escola deixou de cumprir uma obrigação exige examinar também o ensino que ofereceu. A minuta separa essas duas questões para que estudantes, famílias, docentes e gestores possam identificar as providências exigíveis.
 
-| Arquivo | O que editar |
-|---|---|
-| `texto.md` | Texto integral, artigos e justificação. |
-| `proposicao.json` | Título, ementa, autor, tema, tipo, esfera, situação e versão do esquema. |
-| `schema.json` | Contrato JSON Schema v1 usado pelos catálogos. Lista as opções apresentadas no gerador e mantém a aceitação das fichas v1 com a antiga grafia de PEC. |
+## O que a proposta prevê
 
-Cada commit registra uma versão. Para testar em um computador, execute `python3 validar.py` na pasta do repositório. O mesmo comando roda na aba **Actions** a cada edição. Use **Issues** para discutir o texto e **Pull requests** para propor alterações. Quem preferir outra redação pode manter um **fork** e decidir se deseja catalogá-lo.
+- Explicitar na LDB o que o educando pode exigir do poder público e da escola, preservando o direito constitucional à educação e à aprendizagem ao longo da vida.
+- Distinguir os objetivos do currículo dos resultados individuais. O desempenho continua a servir de prova na apuração de falhas e de referência para avaliar a qualidade do ensino.
+- Exigir intervenção pedagógica e acompanhamento diante de defasagens na educação básica, sem condicionar a recuperação obrigatória a diagnóstico adicional.
+- Precisar o papel das bibliotecas escolares e atualizar a terminologia do Compromisso Nacional Criança Alfabetizada e de 13 estratégias do PNE. As medidas para a superação de defasagens de aprendizagem também atendem a quem ainda não adquiriu o conhecimento.
 
-Publique com o tópico `proposicao-legislativa-br`. Retire o tópico para sair da próxima coleta. Após a indexação e a coleta, os leitores encontram a ficha no [Catálogo Legislativo Brasil](https://tmureebe.github.io/catalogo-legislativo-brasil/#consulta) e abrem o texto na versão consultada do seu repositório. Forks com o tópico e os arquivos válidos podem aparecer como entradas próprias. A situação é autodeclarada. Publicar uma minuta aqui é uma etapa independente do protocolo legislativo.
+## Texto e participação
 
-O material do modelo usa a licença [Apache 2.0](LICENSE). Ao criar sua própria proposição, identifique a licença que deseja aplicar ao seu texto.
+- [Leia a minuta e a justificação](texto.md) e [consulte a ficha da proposição](proposicao.json).
+- [Compare a legislação vigente com a proposta](docs/quadro-comparativo.md).
+- [Consulte a análise jurídica e a revisão crítica](docs/analise-juridica.md) e [confira as fontes](docs/referencias.md).
+- Use **Issues** para discutir o texto e **Pull requests** para propor outra redação.
 
+Esta minuta cidadã está em elaboração. Não houve protocolo legislativo. A ficha segue o esquema v1 do [Catálogo Legislativo Brasil](https://tmureebe.github.io/catalogo-legislativo-brasil/). Para conferir os arquivos, execute `python3 validar.py` na raiz do repositório.
+
+**Licença** — O modelo e sua infraestrutura utilizam a [Apache 2.0](LICENSE). A licença específica da minuta permanece a definir pela autoria antes da publicação.
