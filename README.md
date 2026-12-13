@@ -1,4 +1,8 @@
-# Direito à educação, objetivos de aprendizagem e deveres de ensino
+# Proposta de PL federal — Direito à educação, objetivos de aprendizagem e deveres de ensino
+
+Este repositório apresenta uma **proposta cidadã de projeto de lei (PL) federal**. A [minuta](texto.md) está em fase de rascunho e ainda não foi protocolada no Congresso Nacional.
+
+## Ementa proposta
 
 Altera as Leis nºs 9.394, de 20 de dezembro de 1996, 12.244, de 24 de maio de 2010, 15.247, de 31 de outubro de 2025, e 15.388, de 14 de abril de 2026, para distinguir as prestações educacionais exigíveis dos objetivos de aprendizagem e dos resultados individuais e precisar a denominação das medidas para a superação de defasagens de aprendizagem.
 
@@ -29,6 +33,6 @@ Quando um estudante ainda não aprendeu o conteúdo previsto, a escola precisa a
 - [Consulte a análise jurídica e a revisão crítica](docs/analise-juridica.md) e [confira as fontes](docs/referencias.md).
 - Use **Issues** para discutir o texto e **Pull requests** para propor outra redação.
 
-Esta minuta cidadã está em elaboração. Não houve protocolo legislativo. A ficha segue o esquema v1 do [Catálogo Legislativo Brasil](https://tmureebe.github.io/catalogo-legislativo-brasil/). Para conferir os arquivos, execute `python3 validar.py` na raiz do repositório.
+A ficha segue o esquema v1 do [Catálogo Legislativo Brasil](https://tmureebe.github.io/catalogo-legislativo-brasil/). Para conferir os arquivos, execute `python3 validar.py` na raiz do repositório.
 
 **Licença** — O modelo e sua infraestrutura utilizam a [Apache 2.0](LICENSE). A licença específica da minuta permanece a definir pela autoria antes da publicação.
