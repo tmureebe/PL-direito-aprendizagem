@@ -1,10 +1,49 @@
 # Proposta de PL federal — Direito à educação, objetivos de aprendizagem e deveres de ensino
 
-Este repositório apresenta uma **proposta cidadã de projeto de lei (PL) federal**. A [minuta](texto.md) está em fase de rascunho e ainda não foi protocolada no Congresso Nacional.
+**Quando um estudante não aprende o que deveria, o que ele e sua família podem exigir da escola e do governo?** Esta proposta de lei federal busca deixar a resposta mais clara.
 
-## Ementa proposta
+É uma proposta cidadã, ainda em rascunho. Ela não foi protocolada no Congresso Nacional e não está em vigor.
 
-Altera as Leis nºs 9.394, de 20 de dezembro de 1996, 12.244, de 24 de maio de 2010, 15.247, de 31 de outubro de 2025, e 15.388, de 14 de abril de 2026, para distinguir as prestações educacionais exigíveis dos objetivos de aprendizagem e dos resultados individuais e precisar a denominação das medidas para a superação de defasagens de aprendizagem.
+## Por que isso importa
+
+Imagine uma turma que deveria aprender a comparar frações. No fim do período, uma aluna ainda não consegue. O que aconteceu?
+
+- A escola pode não ter ensinado a matéria.
+- A escola pode ter ensinado bem, mas a aluna ainda precisa de mais tempo ou de outro tipo de ajuda.
+- A aluna pode ter aprendido, mas a prova não era acessível para ela.
+
+A nota, sozinha, não mostra qual foi o caso. Em todos eles, porém, a escola precisa entender o que houve e agir.
+
+O contrário também acontece: se a escola deixou de dar a matéria e um aluno aprendeu por conta própria, a nota boa não apaga a falha da escola.
+
+Hoje, leis e planos de educação falam em “direitos de aprendizagem” sem sempre explicar o que se pode cobrar, e de quem. É o direito a ter aulas? A receber apoio? A alcançar certo resultado? Essa dúvida dificulta a vida de quem precisa cobrar e de quem precisa cumprir.
+
+## O que a proposta muda
+
+- **Diz o que o estudante pode exigir.** Do poder público, vaga, condições de permanência e ensino de qualidade. Da escola, pública ou privada, o ensino do que está no currículo, acompanhamento, avaliação e apoio. De ambos, acessibilidade e atendimento especializado para quem precisa.
+- **Deixa claro que a escola deve agir diante da dificuldade.** Se um estudante da educação básica (da educação infantil ao ensino médio) não aprendeu o esperado para aquele momento, a escola deve adotar medidas de apoio e acompanhar seu progresso.
+- **Separa a falta de resultado da falta de ensino.** Um aluno não ter aprendido algo não prova, sozinho, que a escola ou o professor descumpriu a lei. Mas o resultado continua valendo como prova para investigar falhas.
+- **Troca uma expressão que confunde.** Programas atuais falam em “recomposição das aprendizagens”. Só que recompor sugere recuperar algo que já se teve, e muitas crianças ainda não tiveram a chance de aprender aquele conteúdo. O texto passa a falar em “superação de defasagens de aprendizagem”, ou seja, da diferença entre o que o estudante já aprendeu e o que se espera naquela etapa.
+
+## O que a proposta não faz
+
+- Não promete que todos os alunos terão a mesma nota ou aprenderão no mesmo ritmo.
+- Não culpa o estudante pela dificuldade nem livra a escola de responder por suas falhas.
+- Não acaba com as metas de qualidade da educação.
+- Não exige laudo ou diagnóstico para o aluno ter direito à recuperação.
+
+## Leia mais e participe
+
+- [Texto completo da proposta e sua justificativa](texto.md)
+- [Comparação entre a lei atual e a proposta](docs/quadro-comparativo.md)
+- [Análise jurídica, com limites e riscos](docs/analise-juridica.md)
+- [Fontes consultadas](docs/referencias.md)
+
+Você não precisa ser da área do direito para participar. Para comentar, fazer uma pergunta ou apontar um problema, abra uma [issue](https://github.com/tmureebe/PL-direito-aprendizagem/issues), que é um tópico de conversa (requer conta gratuita no GitHub). Para sugerir outra redação, envie um *pull request*.
+
+## Dados formais
+
+**Ementa** (o resumo oficial do que a lei altera): Altera as Leis nºs 9.394, de 20 de dezembro de 1996, 12.244, de 24 de maio de 2010, 15.247, de 31 de outubro de 2025, e 15.388, de 14 de abril de 2026, para distinguir as prestações educacionais exigíveis dos objetivos de aprendizagem e dos resultados individuais e precisar a denominação das medidas para a superação de defasagens de aprendizagem.
 
 | Campo | Informação |
 | --- | --- |
@@ -15,24 +54,6 @@ Altera as Leis nºs 9.394, de 20 de dezembro de 1996, 12.244, de 24 de maio de 2
 | Situação | Rascunho |
 | Localidade | Brasil — âmbito nacional |
 
-## Por que esta proposta foi criada
-
-Quando um estudante ainda não aprendeu o conteúdo previsto, a escola precisa avaliar a dificuldade e oferecer o apoio devido. Saber se a escola deixou de cumprir uma obrigação exige examinar também o ensino que ofereceu. A minuta separa essas duas questões para que estudantes, famílias, docentes e gestores possam identificar as providências exigíveis.
-
-## O que a proposta prevê
-
-- Explicitar na LDB o que o educando pode exigir do poder público e da escola, preservando o direito constitucional à educação e à aprendizagem ao longo da vida.
-- Distinguir os objetivos do currículo dos resultados individuais. O desempenho continua a servir de prova na apuração de falhas e de referência para avaliar a qualidade do ensino.
-- Exigir intervenção pedagógica e acompanhamento diante de defasagens na educação básica, sem condicionar a recuperação obrigatória a diagnóstico adicional.
-- Precisar o papel das bibliotecas escolares e atualizar a terminologia do Compromisso Nacional Criança Alfabetizada e de 13 estratégias do PNE. As medidas para a superação de defasagens de aprendizagem também atendem a quem ainda não adquiriu o conhecimento.
-
-## Texto e participação
-
-- [Leia a minuta e a justificação](texto.md) e [consulte a ficha da proposição](proposicao.json).
-- [Compare a legislação vigente com a proposta](docs/quadro-comparativo.md).
-- [Consulte a análise jurídica e a revisão crítica](docs/analise-juridica.md) e [confira as fontes](docs/referencias.md).
-- Use **Issues** para discutir o texto e **Pull requests** para propor outra redação.
-
-A ficha segue o esquema v1 do [Catálogo Legislativo Brasil](https://tmureebe.github.io/catalogo-legislativo-brasil/). Para conferir os arquivos, execute `python3 validar.py` na raiz do repositório.
+Estes dados também estão na [ficha da proposição](proposicao.json). A ficha segue o esquema v1 do [Catálogo Legislativo Brasil](https://tmureebe.github.io/catalogo-legislativo-brasil/). Para conferir os arquivos, execute `python3 validar.py` na raiz do repositório.
 
 **Licença** — O modelo e sua infraestrutura utilizam a [Apache 2.0](LICENSE). A licença específica da minuta permanece a definir pela autoria antes da publicação.
