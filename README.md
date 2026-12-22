@@ -56,4 +56,7 @@ Você não precisa ser da área do direito para participar. Para comentar, fazer
 
 Estes dados também estão na [ficha da proposição](proposicao.json). A ficha segue o esquema v1 do [Catálogo Legislativo Brasil](https://tmureebe.github.io/catalogo-legislativo-brasil/). Para conferir os arquivos, execute `python3 validar.py` na raiz do repositório.
 
-**Licença** — O modelo e sua infraestrutura utilizam a [Apache 2.0](LICENSE). A licença específica da minuta permanece a definir pela autoria antes da publicação.
+## Licença
+
+- **Textos:** A minuta, sua justificação, este README e os demais documentos da proposta em `docs/` estão sob a licença [Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)](LICENSE-CC-BY-4.0.txt). Você pode copiar, divulgar e adaptar, inclusive para apresentar a proposta, desde que cite a autoria (tmureebe), inclua o link para a licença e indique se fez mudanças.
+- **Código e modelo:** O modelo do repositório e sua infraestrutura (código, esquema, guia de uso e exemplos) seguem a licença [Apache 2.0](LICENSE).
